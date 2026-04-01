@@ -1,0 +1,22 @@
+{
+  "name": "auto_check",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "scheduler": "node scheduler.js",
+    "scheduler:now": "node scheduler.js --now",
+    "test:pt": "npx playwright test tests/PT_check.test.ts --project=chromium"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.5.0"
+  },
+  "dependencies": {
+    "@azure/msal-node": "^5.1.1",
+    "node-schedule": "^2.1.1"
+  }
+}

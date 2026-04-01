@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>PT Check Test Report</title>
+    <style>
+        body { font-family: Segoe UI, Arial, sans-serif; padding: 20px; background: #fafafa; }
+        h1 { color: #d32f2f; }
+        h2 { color: #333; border-bottom: 2px solid #d32f2f; padding-bottom: 5px; }
+        .alert-box { background: #fff3f3; border-left: 5px solid #d32f2f; padding: 15px 20px; margin: 20px 0; border-radius: 4px; }
+        .alert-box p { margin: 5px 0; font-weight: bold; color: #d32f2f; font-size: 15px; }
+        pre { background: #f5f5f5; padding: 15px; border-radius: 5px; overflow-x: auto; font-size: 13px; border: 1px solid #ddd; }
+        table { border-collapse: collapse; width: 100%; margin: 10px 0; }
+        th { background: #d32f2f; color: white; padding: 10px; text-align: left; }
+        tr:nth-child(even) { background: #f9f9f9; }
+        .footer { color: #999; font-size: 12px; margin-top: 30px; border-top: 1px solid #ddd; padding-top: 10px; }
+    </style>
+</head>
+<body>
+    <h1>&#x1F6A8; PT Production Decision Fields Check - FAILED</h1>
+    
+    <div class="alert-box">
+        <p>PT Error Alert - Production</p>
+        <p>Total Errors: 1</p>
+        <p>Products Affected: decision new client field is empty.</p>
+        <p>Field Range: Account Location / Revenue Shift / Reporting Time Zone</p>
+    </div>
+
+    <h2>Current Failure Details</h2>
+    <p><strong>Time:</strong> 2026/4/1 12:12:17</p>
+    <p><strong>Test:</strong> PT_check.test.ts</p>
+
+    <h3>STDOUT</h3>
+    <pre>
+Running 1 test using 1 worker
+
+[1A[2K[1/1] [chromium] › tests\PT_check.test.ts:4:5 › test
+[1A[2K[2/1] (retries) [chromium] › tests\PT_check.test.ts:4:5 › test (retry #1)
+[1A[2K  1) [chromium] › tests\PT_check.test.ts:4:5 › test ────────────────────────────────────────────────
+
+    TimeoutError: locator.click: Timeout 200000ms exceeded.
+    Call log:
+    [2m  - waiting for getByRole('link', { name: 'New Client Management' })[22m
+
+
+      22 |
+      23 |
+    &gt; 24 |   await page1.getByRole('link', { name: 'New Client Management' }).click();
+         |                                                                    ^
+      25 |
+      26 |   await page1.locator('#iframepage').contentFrame().getByRole('button', { name: 'Create New Account' }).click();
+      27 |
+        at C:\Users\David_Y_Wang\code\Auto_check\tests\PT_check.test.ts:24:68
+
+    Error Context: test-results\PT_check-test-chromium\error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    TimeoutError: locator.click: Timeout 200000ms exceeded.
+    Call log:
+    [2m  - waiting for getByRole('link', { name: 'New Client Management' })[22m
+
+
+      22 |
+      23 |
+    &gt; 24 |   await page1.getByRole('link', { name: 'New Client Management' }).click();
+         |                                                                    ^
+      25 |
+      26 |   await page1.locator('#iframepage').contentFrame().getByRole('button', { name: 'Create New Account' }).click();
+      27 |
+        at C:\Users\David_Y_Wang\code\Auto_check\tests\PT_check.test.ts:24:68
+
+    Error Context: test-results\PT_check-test-chromium-retry1\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\PT_check-test-chromium-retry1\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\PT_check-test-chromium-retry1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[1A[2K  1 failed
+    [chromium] › tests\PT_check.test.ts:4:5 › test ─────────────────────────────────────────────────
+</pre>
+
+    <h3>STDERR</h3>
+    <pre></pre>
+
+    <h2>Failure History (1 total failures)</h2>
+    <p style="color:#666;font-size:13px;">
+        To clean up history data, edit or delete: <code>C:/Users/David_Y_Wang/code/Auto_check/failure-history.json</code>
+    </p>
+    <table>
+        <thead>
+            <tr>
+                <th style="width:50px;">#</th>
+                <th style="width:200px;">Time</th>
+                <th style="width:100px;">Screenshot</th>
+                <th>Test Output</th>
+            </tr>
+        </thead>
+        <tbody>
+            
+        <tr>
+            <td style="padding:8px;border:1px solid #ddd;text-align:center;">1</td>
+            <td style="padding:8px;border:1px solid #ddd;">2026/4/1 12:12:17</td>
+            <td style="padding:8px;border:1px solid #ddd;">✅ Yes</td>
+            <td style="padding:8px;border:1px solid #ddd;max-width:600px;overflow:hidden;">
+                <details><summary>Click to expand</summary>
+                <pre style="white-space:pre-wrap;font-size:12px;">
+Running 1 test using 1 worker
+
+[1A[2K[1/1] [chromium] › tests\PT_check.test.ts:4:5 › test
+[1A[2K[2/1] (retries) [chromium] › tests\PT_check.test.ts:4:5 › test (retry #1)
+[1A[2K  1) [chromium] › tests\PT_check.test.ts:4:5 › test ────────────────────────────────────────────────
+
+    TimeoutError: locator.click: Timeout 200000ms exceeded.
+    Call log:
+    [2m  - waiting for getByRole('link', { name: 'New Client Management' })[22m
+
+
+      22 |
+      23 |
+    &gt; 24 |   await page1.getByRole('link', { name: 'New Client Management' }).click();
+         |                                                                    ^
+      25 |
+      26 |   await page1.locator('#iframepage').contentFrame().getByRole('button', { name: 'Create New Account' }).click();
+      27 |
+        at C:\Users\David_Y_Wang\code\Auto_check\tests\PT_check.test.ts:24:68
+
+    Error Context: test-results\PT_check-test-chromium\error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    TimeoutError: locator.click: Timeout 200000ms exceeded.
+    Call log:
+    [2m  - waiting for getByRole('link', { name: 'New Client Management' })[22m
+
+
+      22 |
+      23 |
+    &gt; 24 |   await page1.getByRole('link', { name: 'New Client Management' }).click();
+         |                                                                    ^
+      25 |
+      26 |   await page1.locator('#iframepage').contentFrame().getByRole('button', { name: 'Create New Account' }).click();
+      27 |
+        at C:\Users\David_Y_Wang\code\Auto_check\tests\PT_check.test.ts:24:68
+
+    Error Context: test-results\PT_check-test-chromium-retry1\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\PT_check-test-chromium-retry1\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\PT_check-test-chromium-retry1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[1A[2K  1 failed
+    [chromium] › tests\PT_check.test.ts:4:5 › test ─────────────────────────────────────────────────
+</pre>
+                </details>
+            </td>
+        </tr>
+        </tbody>
+    </table>
+
+    <div class="footer">
+        Auto_check Scheduler | Generated at 2026/4/1 12:12:17
+    </div>
+</body>
+</html>
